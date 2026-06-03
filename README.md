@@ -1,0 +1,2 @@
+# PolluSkin-AI-AI-Powered-Personalized-Assessment-of-Pollution-Induced-Skin-and-Scalp-Stress
+PolluSkin AI is an AI-powered web application that analyzes skin and scalp conditions using MobileNetV2 and real-time pollution data from the WAQI API. The system detects acne, normal skin, hair loss, and healthy scalp conditions, identifies pollution-related causes, and provides personalized recommendations for better skin and scalp health.
